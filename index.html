@@ -1,0 +1,462 @@
+<!DOCTYPE HTML>
+<!--
+	Dimension by HTML5 UP — html5up.net | @ajlkn
+	Built for Shruti Sawalwade
+-->
+<html>
+<head>
+	<title>Shruti Sawalwade</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<meta name="description" content="Data Analyst · Product Manager · Operations. B.E. @ MS Ramaiah. IISc Research Intern. Stanford · UVA Darden · IBM certified." />
+	<link rel="stylesheet" href="assets/css/main.css" />
+	<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+	<style>
+		body, input, select, textarea { font-family: 'Space Grotesk', 'Source Sans Pro', sans-serif; }
+		h1, h2, h3, h4, h5, h6 { font-family: 'Space Grotesk', sans-serif; }
+
+		#bg {
+			background: linear-gradient(rgba(8,6,16,0.45), rgba(8,6,16,0.45)), url('images/star.png') center/cover no-repeat;
+		}
+		#bg canvas { position:absolute; top:0; left:0; width:100%!important; height:100%!important; z-index:0; }
+		#bg:after {
+			background-image:
+				radial-gradient(ellipse 70% 50% at 15% 85%, rgba(244,63,94,0.18) 0%, transparent 60%),
+				radial-gradient(ellipse 50% 40% at 85% 15%, rgba(251,191,36,0.12) 0%, transparent 60%) !important;
+			pointer-events: none; z-index: 3;
+		}
+		#main article { width: 60rem !important; max-width: 84vw !important; }
+
+		#header .logo {
+			background: linear-gradient(135deg, #f43f5e, #f59e0b, #fb923c);
+			display: flex !important; align-items: center; justify-content: center;
+			font-family: 'Space Grotesk', sans-serif; font-size: 1.6rem; font-weight: 700;
+			color: #fff; letter-spacing: 0.05em;
+			box-shadow: 0 0 40px rgba(244,63,94,0.5), 0 0 80px rgba(245,158,11,0.2);
+			animation: glowPulse 3s ease-in-out infinite;
+			border: 3px solid rgba(255,255,255,0.15);
+		}
+		@keyframes glowPulse {
+			0%,100% { box-shadow: 0 0 30px rgba(244,63,94,0.4), 0 0 60px rgba(245,158,11,0.15); }
+			50%      { box-shadow: 0 0 55px rgba(244,63,94,0.7), 0 0 110px rgba(245,158,11,0.25); }
+		}
+
+		#header h1 {
+			background: linear-gradient(135deg, #fecdd3 0%, #fda4af 35%, #fcd34d 100%);
+			-webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+			letter-spacing: 0.35rem;
+			filter: drop-shadow(0 0 10px rgba(244,63,94,0.55)) drop-shadow(0 0 25px rgba(251,191,36,0.3));
+		}
+
+		.avail-pill {
+			display: inline-flex; align-items: center; gap: 7px;
+			background: rgba(34,197,94,0.12); border: 1px solid rgba(34,197,94,0.35);
+			border-radius: 20px; padding: 4px 14px; font-size: 0.72rem; color: #86efac;
+			margin-bottom: 0.9rem; letter-spacing: 0.07em; font-weight: 500; text-transform: uppercase;
+			text-shadow: 0 0 8px rgba(134,239,172,0.6);
+			box-shadow: 0 0 12px rgba(34,197,94,0.2), inset 0 0 8px rgba(34,197,94,0.05);
+		}
+		.avail-dot { width:6px; height:6px; border-radius:50%; background:#22c55e; animation:blink 1.8s infinite; }
+		@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.2} }
+
+		.header-stats { display:flex; justify-content:center; gap:2rem; margin-top:1rem; font-size:0.78rem; color:rgba(255,255,255,0.45); letter-spacing:0.05em; }
+		.header-stats span b { color:rgba(255,255,255,0.85); font-size:0.95rem; display:block; font-weight:600; }
+
+
+		.sparkles-row { display:flex; justify-content:center; align-items:flex-end; gap:1.6rem; margin-top:1.4rem; margin-bottom:-8px; }
+		.sparkle { font-size:1.6rem; display:inline-block; animation:sparkleBob 2.2s ease-in-out infinite; user-select:none; filter:drop-shadow(0 0 8px rgba(244,63,94,0.6)); }
+		.sparkle:nth-child(2){animation-delay:0.3s;font-size:1.3rem;}
+		.sparkle:nth-child(3){animation-delay:0.6s;}
+		.sparkle:nth-child(4){animation-delay:0.9s;font-size:1.3rem;}
+		@keyframes sparkleBob { 0%,100%{transform:translateY(0) rotate(-5deg)} 50%{transform:translateY(-8px) rotate(5deg)} }
+		#bless-wrap { position:relative; display:inline-flex; align-items:flex-end; cursor:pointer; }
+		#bless-bubble {
+			position:absolute; bottom:calc(100% + 10px); left:50%; transform:translateX(-50%);
+			background:rgba(244,63,94,0.12); backdrop-filter:blur(12px);
+			border:1px solid rgba(244,63,94,0.35); border-radius:12px;
+			padding:7px 14px; font-size:0.75rem; color:#fecdd3;
+			white-space:nowrap; line-height:1.5; text-align:center;
+		}
+		#bless-bubble::after { content:''; position:absolute; bottom:-6px; left:50%; transform:translateX(-50%); border:6px solid transparent; border-top-color:rgba(244,63,94,0.35); border-bottom:none; }
+		.plus-one { position:fixed; font-size:1.3rem; font-weight:bold; color:#fda4af; pointer-events:none; z-index:9999; animation:floatUp 0.9s ease forwards; }
+		@keyframes floatUp { 0%{transform:translateY(0) scale(1);opacity:1} 100%{transform:translateY(-80px) scale(1.4);opacity:0} }
+
+		@keyframes letterBounce {
+			0%,100%{transform:translateY(0);color:#fda4af;}
+			25%{transform:translateY(-10px);color:#f43f5e;}
+			50%{transform:translateY(-5px);color:#fcd34d;}
+			75%{transform:translateY(-8px);color:#fb923c;}
+		}
+		.bounce-letter { display:inline-block; animation:letterBounce 2s ease-in-out 5; animation-fill-mode:forwards; font-weight:600; }
+
+		@keyframes colorShift { 0%{color:#fda4af;} 33%{color:#fcd34d;} 66%{color:#fb923c;} 100%{color:#fda4af;} }
+		.kw { font-weight:600; animation:colorShift 4s ease-in-out infinite; }
+
+		.metrics { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:rgba(244,63,94,0.15); border:1px solid rgba(244,63,94,0.2); border-radius:12px; overflow:hidden; margin:1.5rem 0; }
+		.metric { background:rgba(0,0,0,0.3); padding:14px 10px; text-align:center; }
+		.metric .n { display:block; font-size:1.3rem; font-weight:700; background:linear-gradient(135deg,#fda4af,#fcd34d); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
+		.metric .l { display:block; font-size:0.62rem; color:rgba(255,255,255,0.4); margin-top:3px; line-height:1.3; text-transform:uppercase; letter-spacing:0.06em; }
+
+		.exp-list { display:flex; flex-direction:column; }
+		.exp-item { padding:1.2rem 0; border-top:1px solid rgba(255,255,255,0.08); }
+		.exp-item:last-child { border-bottom:1px solid rgba(255,255,255,0.08); }
+		.exp-top { display:flex; align-items:flex-start; justify-content:space-between; gap:1rem; margin-bottom:0.3rem; }
+		.exp-co { font-weight:700; font-size:0.95rem; color:#fecdd3; text-transform:none; letter-spacing:0.01em; }
+		.exp-badge { font-size:0.62rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; background:rgba(244,63,94,0.15); border:1px solid rgba(244,63,94,0.3); color:#fda4af; border-radius:4px; padding:2px 7px; white-space:nowrap; }
+		.exp-role { font-size:0.78rem; color:rgba(255,255,255,0.45); margin-bottom:0.7rem; }
+		.exp-bullets { list-style:none; display:flex; flex-direction:column; gap:5px; }
+		.exp-bullets li { font-size:0.82rem; color:rgba(255,255,255,0.6); line-height:1.65; padding-left:14px; position:relative; }
+		.exp-bullets li::before { content:'▸'; position:absolute; left:0; color:#f43f5e; font-size:0.7rem; top:3px; }
+		.exp-chips { display:flex; flex-wrap:wrap; gap:5px; margin-top:0.7rem; }
+		.exp-chip { font-size:0.65rem; background:rgba(245,158,11,0.1); border:1px solid rgba(245,158,11,0.2); color:#fcd34d; border-radius:4px; padding:2px 7px; }
+
+		.proj-grid { display:flex; flex-direction:column; gap:0.8rem; }
+		.proj-card { background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:12px; padding:1.2rem 1.4rem; transition:background 0.2s,border-color 0.2s,transform 0.2s; }
+		.proj-card:hover { background:rgba(244,63,94,0.06); border-color:rgba(244,63,94,0.3); transform:translateY(-2px); }
+		.proj-name { font-weight:700; font-size:0.92rem; color:#fecdd3; text-transform:none; letter-spacing:0.01em; display:block; margin-bottom:0.5rem; }
+		.proj-desc { font-size:0.8rem; color:rgba(255,255,255,0.55); line-height:1.7; margin-bottom:0.6rem; }
+		.proj-stat { font-size:0.72rem; color:rgba(255,255,255,0.3); margin-bottom:0.7rem; }
+		.proj-tags { display:flex; flex-wrap:wrap; gap:5px; }
+		.proj-tag { font-size:0.65rem; background:rgba(244,63,94,0.1); border:1px solid rgba(244,63,94,0.22); color:#fda4af; border-radius:4px; padding:2px 8px; }
+
+		.sk-group { margin-bottom:1.1rem; }
+		.sk-label { font-size:0.65rem; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:rgba(244,63,94,0.7); margin-bottom:0.5rem; }
+		.sk-chips { display:flex; flex-wrap:wrap; gap:5px; }
+		.sk-chip { font-size:0.75rem; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.1); border-radius:6px; padding:4px 10px; color:rgba(255,255,255,0.7); transition:border-color 0.15s,color 0.15s; }
+		.sk-chip:hover { border-color:rgba(244,63,94,0.4); color:#fda4af; }
+
+		.cert-list { display:flex; flex-direction:column; }
+		.cert-item { padding:0.9rem 0; border-top:1px solid rgba(255,255,255,0.07); display:grid; grid-template-columns:auto 1fr; gap:12px; align-items:start; }
+		.cert-item:last-child { border-bottom:1px solid rgba(255,255,255,0.07); }
+		.cert-icon { font-size:1.1rem; padding-top:2px; }
+		.cert-name { font-weight:600; font-size:0.88rem; color:#fecdd3; margin-bottom:2px; }
+		.cert-name a { color:#fda4af; border-bottom:1px dotted rgba(253,164,175,0.4); text-decoration:none; }
+		.cert-name a:hover { color:#f43f5e; }
+		.cert-desc { font-size:0.76rem; color:rgba(255,255,255,0.45); line-height:1.5; }
+
+		.ach-list { display:flex; flex-direction:column; }
+		.ach-item { padding:0.9rem 0; border-top:1px solid rgba(255,255,255,0.07); display:grid; grid-template-columns:40px 1fr; gap:14px; }
+		.ach-item:last-child { border-bottom:1px solid rgba(255,255,255,0.07); }
+		.ach-num { font-size:0.65rem; font-weight:700; color:rgba(244,63,94,0.6); letter-spacing:0.08em; padding-top:3px; }
+		.ach-title { font-weight:600; font-size:0.88rem; color:#fecdd3; margin-bottom:4px; text-transform:none; }
+		.ach-desc { font-size:0.78rem; color:rgba(255,255,255,0.5); line-height:1.6; }
+
+		.profile-photo {
+			display:block; margin:0 auto 1.4rem; width:140px; height:140px;
+			border-radius:50%; object-fit:cover; object-position:top;
+			border:3px solid rgba(244,63,94,0.5);
+			box-shadow:0 0 30px rgba(244,63,94,0.3), 0 0 60px rgba(245,158,11,0.1);
+		}
+
+		.contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:rgba(244,63,94,0.15); border-radius:12px; overflow:hidden; margin-top:1.4rem; }
+		.contact-grid a { background:rgba(0,0,0,0.3); padding:18px 20px; border-bottom:none !important; transition:background 0.15s; }
+		.contact-grid a:hover { background:rgba(244,63,94,0.1); }
+		.c-label { font-size:0.62rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:rgba(244,63,94,0.7); margin-bottom:4px; }
+		.c-val { font-size:0.85rem; color:rgba(255,255,255,0.85); }
+
+		#peek-cat {
+			position: fixed;
+			bottom: -110px;
+			right: 40px;
+			width: 130px;
+			z-index: 9999;
+			cursor: pointer;
+			animation: catPeek 3s ease-in-out infinite;
+			transition: bottom 0.4s cubic-bezier(0.34,1.56,0.64,1);
+		}
+		#peek-cat:hover { bottom: -20px; }
+		#peek-cat img { width: 100%; display: block; filter: drop-shadow(0 8px 24px rgba(0,0,0,0.5)); }
+		@keyframes catPeek {
+			0%,100% { transform: translateY(0); }
+			50%      { transform: translateY(-12px); }
+		}
+		#peek-bubble {
+			position: absolute;
+			top: -44px;
+			left: 50%;
+			transform: translateX(-50%);
+			background: rgba(255,255,255,0.12);
+			backdrop-filter: blur(10px);
+			border: 1px solid rgba(255,255,255,0.25);
+			border-radius: 12px;
+			padding: 6px 14px;
+			font-size: 0.78rem;
+			color: #fff;
+			white-space: nowrap;
+			opacity: 0;
+			transition: opacity 0.2s;
+			pointer-events: none;
+			font-family: 'Space Grotesk', sans-serif;
+		}
+		#peek-bubble::after {
+			content: '';
+			position: absolute;
+			bottom: -6px; left: 50%;
+			transform: translateX(-50%);
+			border: 6px solid transparent;
+			border-top-color: rgba(255,255,255,0.25);
+			border-bottom: none;
+		}
+		#peek-cat:hover #peek-bubble { opacity: 1; }
+
+		@media screen and (max-width:736px) {
+			.metrics { grid-template-columns:repeat(2,1fr); }
+			.contact-grid { grid-template-columns:1fr; }
+			.header-stats { gap:1.2rem; }
+			#peek-cat { right: 16px; width: 100px; }
+		}
+	</style>
+</head>
+<body class="is-preload">
+
+<div id="wrapper">
+
+	<header id="header">
+		<div class="logo" style="background:none;box-shadow:none;animation:none;border:none;padding:0;overflow:hidden;"><img src="images/avatar.png" alt="Shruti Sawalwade" style="width:100%;height:100%;object-fit:cover;object-position:top;border-radius:50%;" /></div>
+		<div class="content">
+			<div class="inner">
+				<div class="avail-pill"><span class="avail-dot"></span> Open to Work — Data Analyst · PM · Operations</div>
+				<h1>Shruti Sawalwade</h1>
+				<p style="letter-spacing:0.18em;font-size:0.92rem;font-weight:700;color:rgba(255,255,255,0.92);margin-bottom:0.3rem;text-shadow:0 0 12px rgba(244,63,94,0.9),0 0 28px rgba(244,63,94,0.55),0 0 55px rgba(251,191,36,0.35);">
+					DATA ANALYST &nbsp;·&nbsp; PRODUCT MANAGER &nbsp;·&nbsp; OPERATIONS
+				</p>
+				<p style="font-size:0.78rem;color:rgba(255,255,255,0.35);margin-bottom:0;">
+					B.E. EEE @ MS Ramaiah Institute of Technology &nbsp;·&nbsp; Bangalore
+				</p>
+				<div class="header-stats">
+					<span><b>500+</b>data points analyzed</span>
+					<span><b>25%</b>faster decisions</span>
+					<span><b>9</b>workstreams owned</span>
+				</div>
+			</div>
+			<div class="sparkles-row">
+				<span class="sparkle">✨</span>
+				<span class="sparkle">🌸</span>
+				<span class="sparkle">✨</span>
+				<span class="sparkle">🌸</span>
+				<div id="bless-wrap">
+					<div id="bless-bubble">Click for good luck! 🌸</div>
+					<span class="sparkle" style="animation-delay:1.2s;cursor:pointer;">✨</span>
+				</div>
+			</div>
+		</div>
+		<nav>
+			<ul>
+				<li><a href="#intro">Intro</a></li>
+				<li><a href="#experience">Work</a></li>
+				<li><a href="#projects">Projects</a></li>
+				<li><a href="#skills">Skills</a></li>
+				<li><a href="#contact">Contact</a></li>
+				<li><a href="#resume">Resume</a></li>
+				<li><a href="https://www.linkedin.com/in/shruti-sawalwade" target="_blank">LinkedIn ↗</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<div id="main">
+
+		<!-- Intro -->
+		<article id="intro">
+			<h2 class="major">Intro</h2>
+			<img src="images/avatar.png" alt="Shruti Sawalwade" class="profile-photo" />
+			<p>Looking for <span class="kw">Data Analyst</span>, <span class="kw" style="animation-delay:1.3s;">Product Management</span>, and <span class="kw" style="animation-delay:2.6s;">Operations</span> roles — targeting Google, Meta, Databricks, Amazon, Atlassian, Stripe.</p>
+			<div class="metrics">
+				<div class="metric"><span class="n">500+</span><span class="l">Data points analyzed</span></div>
+				<div class="metric"><span class="n">25%</span><span class="l">Faster decisions</span></div>
+				<div class="metric"><span class="n">30%</span><span class="l">Reporting cut</span></div>
+				<div class="metric"><span class="n">9</span><span class="l">Workstreams owned</span></div>
+			</div>
+			<p>
+				Hi — I'm Shruti. I'm finishing my B.E. at
+				<span class="bounce-letter" style="animation-delay:0s">M</span><span class="bounce-letter" style="animation-delay:0.08s">S</span>&nbsp;<span class="bounce-letter" style="animation-delay:0.16s">R</span><span class="bounce-letter" style="animation-delay:0.24s">a</span><span class="bounce-letter" style="animation-delay:0.32s">m</span><span class="bounce-letter" style="animation-delay:0.4s">a</span><span class="bounce-letter" style="animation-delay:0.48s">i</span><span class="bounce-letter" style="animation-delay:0.56s">a</span><span class="bounce-letter" style="animation-delay:0.64s">h</span>
+				while shipping real analytical work. At IISc I owned 9 concurrent research workstreams end-to-end — built live KPI dashboards, automated ETL data pipelines, and compressed iteration cycles by <strong>25%</strong> with zero escalations and zero missed milestones.
+			</p>
+			<p>I convert raw signals into decisions. Whether it's a <span class="kw">funnel analysis</span> that surfaces 5 friction points projected to lift CVR 15–20%, a <span class="kw" style="animation-delay:1s;">RICE-prioritized roadmap</span> that cuts launch scope 40% while preserving 90% of value, or an <span class="kw" style="animation-delay:2s;">SOP system</span> that scales to 50+ concurrent workstreams with zero training overhead — I build things that compound.</p>
+			<div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:1rem;margin-top:0.5rem;">
+				<div style="font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:rgba(244,63,94,0.7);margin-bottom:0.8rem;">Education</div>
+				<p style="margin-bottom:0;"><strong>M S Ramaiah Institute of Technology</strong> &nbsp;·&nbsp; B.E. Electrical &amp; Electronics Engineering &nbsp;·&nbsp; <span style="color:rgba(255,255,255,0.4);">Bangalore · 2021–2025</span></p>
+			</div>
+		</article>
+
+		<!-- Experience -->
+		<article id="experience">
+			<h2 class="major">Work</h2>
+			<div class="exp-list">
+				<div class="exp-item">
+					<div class="exp-top">
+						<span class="exp-co">Indian Institute of Science (IISc)</span>
+						<span class="exp-badge">Jul – Sep 2024</span>
+					</div>
+					<div class="exp-role">Research Intern — Data Analysis &amp; Operations · Bangalore</div>
+					<ul class="exp-bullets">
+						<li>Analyzed <strong>500+ experimental data points</strong> using Python (Pandas) and Google Sheets; applied statistical trend analysis, outlier detection, and root-cause analysis — distilled 3 high-signal insights that redirected research strategy and compressed iteration cycles by <strong>25%</strong>.</li>
+						<li>Designed and deployed live <strong>operational KPI dashboards</strong> for a 5-person cross-functional team; automated status tracking via ETL-style data pipelines, eliminated manual reporting overhead by <strong>30%</strong>, zero escalations.</li>
+						<li>Owned 9 concurrent research workstreams end-to-end; defined sprint milestones, success criteria, and scope boundaries — <strong>100% on-schedule delivery</strong> with zero scope creep across all tracks.</li>
+						<li>Institutionalized weekly risk review cadence; identified and neutralized blockers pre-escalation across 9 parallel tracks, reducing unplanned execution delays by <strong>20%</strong> with zero missed milestones.</li>
+					</ul>
+					<div class="exp-chips">
+						<span class="exp-chip">Python (Pandas)</span><span class="exp-chip">SQL</span><span class="exp-chip">Google Sheets</span><span class="exp-chip">KPI Dashboards</span><span class="exp-chip">Statistical Analysis</span><span class="exp-chip">ETL</span><span class="exp-chip">Root-Cause Analysis</span>
+					</div>
+				</div>
+				<div class="exp-item">
+					<div class="exp-top">
+						<span class="exp-co">Renutron Power Solutions India Pvt. Ltd.</span>
+						<span class="exp-badge">Sep – Oct 2023</span>
+					</div>
+					<div class="exp-role">Project Engineer — Feasibility &amp; Data Analysis · Bangalore</div>
+					<ul class="exp-bullets">
+						<li>Conducted multi-dimensional feasibility analysis across structural, spatial, and energy output variables for <strong>6+ sites</strong>; data-driven risk ranking informed go/no-go decisions with <strong>100% accuracy</strong>.</li>
+						<li>Ran quantitative trade-off analysis across cost, footprint, and output configurations; optimized site-specific designs, improving installation efficiency by <strong>20%</strong> and eliminating rework on 2 high-risk sites.</li>
+						<li>Built predictive risk reports from historical data; identified delay pattern signals pre-escalation, reducing execution delays by <strong>15%</strong> and maintaining 100% on-time delivery.</li>
+					</ul>
+					<div class="exp-chips">
+						<span class="exp-chip">Data Analysis</span><span class="exp-chip">Risk Assessment</span><span class="exp-chip">Process Optimization</span><span class="exp-chip">Stakeholder Management</span>
+					</div>
+				</div>
+			</div>
+		</article>
+
+		<!-- Projects -->
+		<article id="projects">
+			<h2 class="major">Projects</h2>
+			<div class="proj-grid">
+				<div class="proj-card">
+					<span class="proj-name">LinkedIn Job Discovery — Product Teardown &amp; PRD</span>
+					<p class="proj-desc">Executed structured product teardown across 10+ user scenarios; mapped the full job-seeker funnel using cohort analysis and funnel drop-off data. Identified 5 root-cause friction points ranked by user impact severity. Shipped 3 RICE-prioritized feature specs with user stories, edge cases, A/B test designs, and instrumented success metrics mapped to LinkedIn's north star KPIs.</p>
+					<div class="proj-stat">Projected 15–20% CVR uplift &nbsp;·&nbsp; 2 success metrics instrumented &nbsp;·&nbsp; A/B framework with sample size calculations</div>
+					<div class="proj-tags"><span class="proj-tag">Funnel Analysis</span><span class="proj-tag">Cohort Analysis</span><span class="proj-tag">RICE Prioritization</span><span class="proj-tag">PRD Writing</span><span class="proj-tag">A/B Testing</span><span class="proj-tag">KPI Design</span></div>
+				</div>
+				<div class="proj-card">
+					<span class="proj-name">Swiggy MVP — Home-Cooked Meal Subscription Platform</span>
+					<p class="proj-desc">Scoped launch-ready MVP via RICE; locked P0 features (subscription flow, chef onboarding, geo-matching), deprioritized 4 features to v2 — cut launch scope by 40% while preserving 90% of core value hypothesis. Defined north star metric (weekly active subscriptions) + 3 instrumented KPIs. Designed full-funnel KPI architecture and A/B test framework for statistically significant iteration from day 1.</p>
+					<div class="proj-stat">↓ 40% launch scope &nbsp;·&nbsp; North star + 3 KPIs defined &nbsp;·&nbsp; 3 bottlenecks → ↓25% order failure rate</div>
+					<div class="proj-tags"><span class="proj-tag">0→1 Product</span><span class="proj-tag">RICE</span><span class="proj-tag">North Star Metrics</span><span class="proj-tag">OKRs</span><span class="proj-tag">Cohort Analysis</span><span class="proj-tag">SLA Mapping</span></div>
+				</div>
+				<div class="proj-card">
+					<span class="proj-name">Internship Application Tracker — Workflow Automation &amp; SOP Design</span>
+					<p class="proj-desc">Re-engineered a multi-application tracking workflow into a 4-stage pipeline (applied → interview → offer → rejection) with defined ownership, SLAs, and decision checkpoints. Reduced manual tracking actions from 5–6 to 2–3 per update. Designed system architecture scalable to 50+ concurrent applications with full SOP documentation enabling zero-training onboarding.</p>
+					<div class="proj-stat">↓ 50% process execution time &nbsp;·&nbsp; Scalable to 50+ applications &nbsp;·&nbsp; Zero-training SOP</div>
+					<div class="proj-tags"><span class="proj-tag">Process Engineering</span><span class="proj-tag">SOP Design</span><span class="proj-tag">Workflow Automation</span><span class="proj-tag">Systems Thinking</span></div>
+				</div>
+			</div>
+		</article>
+
+		<!-- Skills -->
+		<article id="skills">
+			<h2 class="major">Skills</h2>
+			<div class="sk-group"><div class="sk-label">Analytics &amp; Data</div><div class="sk-chips"><span class="sk-chip">Python (Pandas)</span><span class="sk-chip">SQL</span><span class="sk-chip">Statistical Analysis</span><span class="sk-chip">A/B Testing</span><span class="sk-chip">Funnel Analysis</span><span class="sk-chip">Cohort Analysis</span><span class="sk-chip">KPI Instrumentation</span><span class="sk-chip">Root-Cause Analysis</span><span class="sk-chip">Data Pipeline Design</span><span class="sk-chip">ETL</span><span class="sk-chip">GA4</span></div></div>
+			<div class="sk-group"><div class="sk-label">Product Management</div><div class="sk-chips"><span class="sk-chip">Product Discovery</span><span class="sk-chip">0→1 Scoping</span><span class="sk-chip">Roadmapping</span><span class="sk-chip">RICE Prioritization</span><span class="sk-chip">PRD Writing</span><span class="sk-chip">OKR Definition</span><span class="sk-chip">GTM Strategy</span><span class="sk-chip">North Star Metrics</span><span class="sk-chip">User Segmentation</span></div></div>
+			<div class="sk-group"><div class="sk-label">Operations &amp; Program Management</div><div class="sk-chips"><span class="sk-chip">Program Planning</span><span class="sk-chip">Process Optimization</span><span class="sk-chip">SOP Design</span><span class="sk-chip">Risk Management</span><span class="sk-chip">Timeline Management</span><span class="sk-chip">Stakeholder Alignment</span><span class="sk-chip">Escalation Management</span><span class="sk-chip">OKR Tracking</span></div></div>
+			<div class="sk-group"><div class="sk-label">Tools &amp; Visualization</div><div class="sk-chips"><span class="sk-chip">Google Sheets (Advanced)</span><span class="sk-chip">MS Excel</span><span class="sk-chip">Dashboard Design</span><span class="sk-chip">Figma</span><span class="sk-chip">Notion</span><span class="sk-chip">Jira</span><span class="sk-chip">Trello</span><span class="sk-chip">Google Workspace</span></div></div>
+
+			<div style="margin-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);padding-top:1.2rem;">
+				<div class="sk-label" style="margin-bottom:0.8rem;">Certifications</div>
+				<div class="cert-list">
+					<div class="cert-item">
+						<div class="cert-icon">🎓</div>
+						<div><div class="cert-name"><a href="https://codeinplace.stanford.edu/" target="_blank" rel="noopener">Code in Place 2025 — Stanford University ↗</a></div><div class="cert-desc">Competitive selection · Python, Pandas, algorithmic thinking, data-driven problem solving</div></div>
+					</div>
+					<div class="cert-item">
+						<div class="cert-icon">🎓</div>
+						<div><div class="cert-name"><a href="https://www.coursera.org/learn/uva-darden-digital-product-management" target="_blank" rel="noopener">Digital Product Management — UVA Darden School of Business ↗</a></div><div class="cert-desc">Product analytics, funnel analysis, A/B testing, agile delivery, stakeholder management</div></div>
+					</div>
+					<div class="cert-item">
+						<div class="cert-icon">🎓</div>
+						<div><div class="cert-name"><a href="https://www.coursera.org/professional-certificates/ibm-product-manager" target="_blank" rel="noopener">IBM Product Manager — Professional Certificate ↗</a></div><div class="cert-desc">KPI instrumentation, roadmapping, OKR setting, cross-functional execution, product analytics</div></div>
+					</div>
+				</div>
+			</div>
+
+			<div style="margin-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);padding-top:1.2rem;">
+				<div class="sk-label" style="margin-bottom:0.8rem;">Achievements</div>
+				<div class="ach-list">
+					<div class="ach-item"><div class="ach-num">A/01</div><div><div class="ach-title">IISc Research Intern — 100% on-schedule, 9 workstreams</div><div class="ach-desc">Zero scope creep, zero escalations, zero missed milestones across 9 parallel research tracks at India's #1 research institution.</div></div></div>
+					<div class="ach-item"><div class="ach-num">A/02</div><div><div class="ach-title">Stanford Code in Place — Competitive Selection</div><div class="ach-desc">Selected into Stanford's competitive Python program out of thousands of global applicants.</div></div></div>
+					<div class="ach-item"><div class="ach-num">A/03</div><div><div class="ach-title">Theatrix Society — Operations Head</div><div class="ach-desc">Directed full operational lifecycle of a 3-day inter-college competition, 15+ teams, zero operational failures.</div></div></div>
+					<div class="ach-item"><div class="ach-num">A/04</div><div><div class="ach-title">E-Cell — Documentation Lead</div><div class="ach-desc">Designed data collection and SOP systems for 5+ events; standardized information pipelines, measurably improved cross-team retrieval efficiency.</div></div></div>
+				</div>
+			</div>
+		</article>
+
+		<!-- Contact -->
+		<article id="resume">
+			<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.2rem;flex-wrap:wrap;gap:10px;">
+				<h2 class="major" style="margin:0;border:none;padding:0;">Resume</h2>
+				<a href="resume.pdf" download="Shruti_Sawalwade_Resume.pdf"
+				   style="display:inline-flex;align-items:center;gap:6px;background:rgba(244,63,94,0.12);border:1px solid rgba(244,63,94,0.4);color:#fda4af;font-size:0.8rem;font-weight:600;padding:7px 16px;border-radius:8px;text-decoration:none;letter-spacing:0.05em;">
+					⬇ Download
+				</a>
+			</div>
+			<div style="width:100%;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,0.1);">
+				<iframe src="resume.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" width="100%" style="display:block;border:none;background:#fff;height:80vh;min-height:1000px;"></iframe>
+			</div>
+		</article>
+
+		<article id="contact">
+			<h2 class="major">Contact</h2>
+			<p>Open to Data Analyst · Product Manager · Operations roles. Based in Bangalore. Best way to reach me is email.</p>
+			<div class="contact-grid">
+				<a href="mailto:shruti1461@gmail.com"><div class="c-label">Email</div><div class="c-val">shruti1461@gmail.com</div></a>
+				<a href="tel:+918669406844"><div class="c-label">Phone</div><div class="c-val">+91 86694 06844</div></a>
+				<a href="https://www.linkedin.com/in/shruti-sawalwade" target="_blank" rel="noopener"><div class="c-label">LinkedIn</div><div class="c-val">/in/shruti-sawalwade</div></a>
+				<a href="#"><div class="c-label">Location</div><div class="c-val">Bangalore, India</div></a>
+			</div>
+			<p style="margin-top:1.5rem;font-size:0.72rem;color:rgba(255,255,255,0.25);text-align:center;margin-bottom:0;">© 2025 Shruti Rajiv Sawalwade · Bangalore, India</p>
+		</article>
+
+	</div>
+	<footer id="footer"></footer>
+</div>
+
+<!-- Peeking cat -->
+<div id="peek-cat">
+	<div id="peek-bubble">What's up? 👋</div>
+	<img src="images/hello-cat.png" alt="Hello cat" />
+</div>
+
+<div id="bg"></div>
+
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/three.min.js"></script>
+<script src="assets/js/vanta.birds.min.js"></script>
+
+<script>
+	VANTA.BIRDS({
+		el: "#bg",
+		mouseControls: true, touchControls: true, gyroControls: false,
+		minHeight: 200, minWidth: 200, scale: 1, scaleMobile: 1,
+		backgroundColor: 0x7192f, backgroundAlpha: 0,
+		color1: 0xff6b6b, color2: 0xfbbf24,
+		colorMode: "varianceGradient",
+		quantity: 5, birdSize: 1, wingSpan: 30, speedLimit: 5,
+		separation: 20, alignment: 20, cohesion: 20
+	});
+
+
+	// Peeking cat click messages
+	var catMsgs = ["What's up? 👋","Hello there! 😺","You found me! 🐱","Hire Shruti! 😄","Meow~ 🐾","Nice portfolio huh? 😏"];
+	var catIdx = 0;
+	document.getElementById('peek-cat').addEventListener('click', function() {
+		catIdx = (catIdx + 1) % catMsgs.length;
+		document.getElementById('peek-bubble').textContent = catMsgs[catIdx];
+	});
+
+	var msgs = ["Good luck is coming your way ✨","The universe is listening 🌸","Wishing you all the best 💫","Your hard work will pay off 🌟","Great things are ahead 🎯"];
+	document.getElementById('bless-wrap').addEventListener('click', function(e) {
+		var bubble = document.getElementById('bless-bubble');
+		var p = document.createElement('div');
+		p.className = 'plus-one'; p.textContent = '🌸';
+		p.style.left = (e.clientX-10)+'px'; p.style.top = (e.clientY-10)+'px';
+		document.body.appendChild(p);
+		setTimeout(function(){ p.remove(); }, 950);
+		bubble.innerHTML = msgs[Math.floor(Math.random()*msgs.length)];
+	});
+</script>
+
+</body>
+</html>
